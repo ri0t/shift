@@ -1,0 +1,4 @@
+"roomname","description","location","connections","connectionnames"
+"Room1","A test room","location","Room2","Door1"
+"Room2","Another test room","location","Room3","Door2"
+"Room3","Another test room","location","Room1","Door3"

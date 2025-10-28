@@ -1,0 +1,35 @@
+- Offline mode
+  - Online content must be flagged (so a warning is displayed)
+  - Packaged as local runnable executable
+  - Savegame with online compatibility? (Traceback of user input gets validated by backend?)
+- Online mode
+  - via ssh
+  - save/load character
+  - machine to subscribe to newsletter
+  - 
+
+- Game Elements
+  - Fast travel
+    - Has to travel room by room and check if blocked
+    - Allows to travel to already visited locations
+  - Time
+    - Every move/interaction should pass time
+    - wait command to wait
+    - Certain things only possible at certain times? Opening times?
+  - Player
+    - Inventory
+    - Knowledge
+    - Skills? Balancing issues, unless it's very simplistic
+    - Player home?
+      - To rest/wait?
+  - NPCs
+    - Static npcs with scripted dialog
+    - AI(LLM) npcs?
+
+
+
+- Story (Betatest)
+  - Invitation to 30 years anniversary
+  - Gotta get into c-base
+- Story (Full game)
+  - Stored elsewhere

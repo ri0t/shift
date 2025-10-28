@@ -1,0 +1,84 @@
+- Meta
+    - Add in-game bug reporting
+    - Implement configuration options
+    - add cheat commands
+    - add packaging foam
+    / web interfaces
+        / image collector
+        - game server
+        - game editor
+    # make it run via ssh
+    # Integrate configuration test
+    # add and customize .gitignore
+    # donation information
+        # support/donation help text
+        - talk to riot to donate for the game
+        - examine the volcano/talk to barbot for c-base
+- User input
+    - harmonize prompt system
+    - Build a way to ignore capitalization
+    - evaluate allowing paths as move targets (move to opposite side)
+- Game content
+    / add more content
+        / room/path generator
+            # rooms & paths
+            / npcs
+            / things
+            - meta and foam generation
+                - Universe slots or something
+            - more attributes
+            - things
+            - npcs
+        / NPCs
+            # dialog system
+            - autonomous routes and movement (only makes sense with the in-game time feature)
+        / add quest system
+            # add quest journals
+            # add quest rewards mechanism
+            - add quest failure conditions
+            / devise a sensible quest giving mechanism (probably needs a dialog system first)
+                # by NPC
+                - by item (e.g. a note on a pinboard)
+- Mechanisms
+    - Lootables (some a bit hidden)
+    - costumes?
+    / add fast travel
+        # location visited flag
+        # squential stepping through graph until stopped or destination reached
+        - add completion for fast travel locations
+    - maybe add in-game time?
+        - add delays for actions
+        - add npc schedules/routines
+        - add wait/sleep facility
+    - Vehicles (if in-game time!)
+        - add vehicle tracking system
+        - add distance/time info to paths
+            - public transport edges have a time component
+            - other (walkable) edges have a time component
+            - vehicles would have a speed component
+            - routing?! Can't take the car/motorbike into the bus.. uh oh
+        - calculate vehicle time based on speed and distance traveled
+    - Map
+        - fake it till you make it
+            - screenshots of osm with one modified for each location ("you are here")
+        - Only full support when the map editor is ready
+        - generate from osm
+    - plug in stories (like, 3rd party story constructs)
+        - e.g. from neighbouring hackerspaces
+    - player stats?
+    - combat?!??!
+    - factions
+        - NPCs can be part of a faction
+        - factions can have goals, objectives, etc.
+        - factions have amicability levels (e.g. hostilities) among each other
+    - Knowledge!
+        - player state gets a facts list of known facts about the world
+        - player can ask questions about facts
+        - player can ask questions about facts that are not known
+        - player gets extra options (dialog, items, npcs) when the necessary facts are known
+# Make and integrate a rudimentary intro screen
+# clean up this mess into their appropriate files
+  # split universe.py into multiple files
+  # move game code out of universe.py
+  # move cli out of universe.py
+# Add a way to save and load game state

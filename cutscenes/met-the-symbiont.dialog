@@ -1,0 +1,30 @@
+[+]
+"Hello my friend! Don't be afraid!"
+> "What?! Who's talking?" [who]
+> "Okay.." [calm]
+> "Ignore" [ignoring]
+
+[ignoring]
+"Are you ignoring me?"
+"Uh, okay. How lame."
+
+[who]
+"I'm living around here and i speak to you telepathically. Don't ask me how that works, i'm not much of a scientist either."
+> "Crazy." [crazy]
+> "I don't know what you're talking about." [calm]
+
+[crazy]
+"No need to offend me. I'm not crazy and i think you're neither. I'm just a curious person."
+> "I'm not crazy!" [calm]
+> "Are you now?" [calm]
+
+[calm]
+"Anyway.. did you find out something about that date, already? Very intriguing task!"
+> "Yes" [found_out]
+> "No" [no_news]
+
+[found_out]
+"Ah, cool!"
+
+[no_news]
+"Aaww, shucks. I would love to know more about it. I think it might happen soon."

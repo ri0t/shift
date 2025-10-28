@@ -1,0 +1,63 @@
+[+]
+"Hello my friend!"
+-> [help_completed] "player.has Bar Key"
+-> [poor] "player.money == 0"
+-> [rich] "player.money >= 2"
+-> [sell]
+
+[poor]
+"Sorry, if you don't have money, i can't sell you anything."
+"Want anything else?"
+> "Yes" [sell]
+> "No" [goodbye]
+
+[rich]
+"Oh, you're loaded! Let me sell you something!"
+> "No" [not_rich]
+> "Yes" [really_rich]
+
+[not_rich]
+"Okay, you're not really rich. Then i won't sell you something. You could help me though!"
+> "Help?" [help]
+> "Reconsider.." [rich]
+
+[help]
+"I'm missing a key. It should be around here somewhere. Could you find and return it?"
+> "Yes" [help_accept]
+> "No" [rich]
+
+[help_accept]
+"Thanks a lot! I don't have time for this right now."
+\quest "Fetch key"
+
+[help_completed]
+"Oh wow, you found it! Thanks! Want anything else?"
+> "Yes" [sell]
+> "No" [goodbye]
+
+[really_rich]
+"Right! I like doing business with rich customers who acknowledge the fact."
+-> [sell]
+
+[sell]
+"What do you want to buy?"
+> "Mate" [buy_mate]
+> "Beer" [buy_beer]
+> "Nothing" [goodbye]
+
+[buy_mate]
+"Alright, cheers. That'll be 1 c-oin."
+\take_money 1
+\give "Mate"
+-> [poor] "player.money < 1"
+-> [sell]
+
+[buy_beer]
+"Alright, cheers. That'll be 2 c-oin."
+\take_money 2
+\give "Beer"
+-> [poor] "player.money < 1"
+-> [sell]
+
+[goodbye]
+"Thank you for your business!"
